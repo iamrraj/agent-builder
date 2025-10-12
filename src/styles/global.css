@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark light;
+  /* Dark theme colors */
+  --color-surface: 9 11 17;
+  --color-surface-muted: 17 20 28;
+  --color-surface-hover: 24 27 36;
+  --color-surface-border: 45 50 62;
+  --color-text-primary: 255 255 255;
+  --color-text-secondary: 160 174 192;
+  --color-text-tertiary: 107 118 135;
+  --color-canvas-bg: 12 14 20;
+  --color-canvas-grid: 30 35 45;
+
+  /* Node colors for dark theme */
+  --color-node-bg: 20 23 31;
+  --color-node-border: 52 58 73;
+  --color-node-shadow: 0 0 0 / 0.5;
+
+  /* Note colors for dark theme */
+  --color-note-bg: 254 240 138;
+  --color-note-border: 234 179 8;
+  --color-note-text: 113 63 18;
+  --color-note-text-secondary: 161 98 7;
+  --color-note-icon-bg: 254 243 199;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-[rgb(var(--color-surface))] text-[rgb(var(--color-text-primary))] antialiased transition-colors duration-200;
+}
+
+body.light {
+  /* Light theme colors */
+  --color-surface: 249 250 251;
+  --color-surface-muted: 255 255 255;
+  --color-surface-hover: 243 244 246;
+  --color-surface-border: 209 213 219;
+  --color-text-primary: 17 24 39;
+  --color-text-secondary: 75 85 99;
+  --color-text-tertiary: 107 114 128;
+  --color-canvas-bg: 243 244 246;
+  --color-canvas-grid: 229 231 235;
+
+  /* Node colors for light theme */
+  --color-node-bg: 255 255 255;
+  --color-node-border: 229 231 235;
+  --color-node-shadow: 0 0 0 / 0.08;
+
+  /* Note colors for light theme */
+  --color-note-bg: 253 224 71;
+  --color-note-border: 234 179 8;
+  --color-note-text: 113 63 18;
+  --color-note-text-secondary: 161 98 7;
+  --color-note-icon-bg: 254 243 199;
+
+  @apply bg-[rgb(var(--color-surface))] text-[rgb(var(--color-text-primary))];
+}
